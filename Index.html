@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Property Finder</title>
+
+<script src="https://cdn.tailwindcss.com"></script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:'Inter',sans-serif;
+background:#f5f6f8;
+color:#111827;
+}
+
+::-webkit-scrollbar{
+display:none;
+}
+
+.hero-mask{
+
+background:
+linear-gradient(to top,
+rgba(255,255,255,1) 0%,
+rgba(255,255,255,.95) 10%,
+rgba(255,255,255,0) 40%);
+
+}
+
+.search-shadow{
+box-shadow:
+0 25px 60px rgba(15,23,42,.10);
+}
+
+.card-shadow{
+box-shadow:
+0 18px 50px rgba(15,23,42,.08);
+}
+
+.glass{
+
+backdrop-filter:blur(12px);
+
+background:
+rgba(255,255,255,.92);
+
+}
+
+</style>
+
+</head>
+
+<body class="bg-[#f6f7f8]">
+
+<div class="max-w-md mx-auto min-h-screen bg-[#f6f7f8]">
+
+<header class="absolute top-0 left-0 right-0 z-30">
+
+<div class="flex items-center justify-between px-6 pt-8">
+
+<button class="w-12 h-12 rounded-full bg-white/95 backdrop-blur flex items-center justify-center shadow-lg">
+
+<svg width="22" height="22" fill="none" stroke="black" stroke-width="2" viewBox="0 0 24 24">
+
+<line x1="3" y1="6" x2="21" y2="6"/>
+
+<line x1="3" y1="12" x2="21" y2="12"/>
+
+<line x1="3" y1="18" x2="21" y2="18"/>
+
+</svg>
+
+</button>
+
+<div class="flex items-center gap-3">
+
+<button class="w-12 h-12 rounded-full bg-white/95 flex items-center justify-center shadow-lg">
+
+<svg width="22" height="22" fill="none" stroke="black" stroke-width="2" viewBox="0 0 24 24">
+
+<path d="M21 21l-4.3-4.3"/>
+
+<circle cx="11" cy="11" r="6"/>
+
+</svg>
+
+</button>
+
+<button class="w-12 h-12 rounded-full bg-white/95 flex items-center justify-center shadow-lg">
+
+<svg width="22" height="22" fill="none" stroke="black" stroke-width="2" viewBox="0 0 24 24">
+
+<circle cx="12" cy="8" r="4"/>
+
+<path d="M4 21c2.2-4 13.8-4 16 0"/>
+
+</svg>
+
+</button>
+
+</div>
+
+</div>
+
+</header>
+
+<section class="relative">
+
+<img
+
+src="https://images.unsplash.com/photo-1600585154340-be6161a56a0"
+
+class="w-full h-[420px] object-cover">
+
+<div class="absolute inset-0 hero-mask"></div>
+
+<div class="absolute bottom-40 left-0 right-0 px-6">
+
+<p class="uppercase tracking-[0.4em] text-[11px] font-bold text-gray-600">
+
+Luxury Living
+
+</p>
+
+<h1 class="text-[42px] font-black leading-[1.05] mt-3 text-black">
+
+Find Your
+Dream Home
+
+</h1>
+
+<p class="text-gray-600 mt-5 leading-7 text-[15px]">
+
+Discover premium apartments, villas and investment
+properties from trusted real estate professionals.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="px-6 -mt-20 relative z-30">
+
+<div class="glass rounded-[32px] p-6 search-shadow">
+
+<div class="flex items-center gap-4">
+
+<div class="w-12 h-12 rounded-2xl bg-black flex items-center justify-center">
+
+<svg width="20" height="20" fill="none" stroke="white" stroke-width="2" viewBox="0 0 24 24">
+
+<path d="M21 21l-4.3-4.3"/>
+
+<circle cx="11" cy="11" r="6"/>
+
+</svg>
+
+</div>
+
+<div>
+
+<h3 class="font-bold">
+
+Search Property
+
+</h3>
+
+<p class="text-sm text-gray-500">
+
+Location, price or keyword
+
+</p>
+
+</div>
+
+</div>
+
+<div class="mt-6">
+
+<input
+
+class="w-full h-14 rounded-2xl border border-gray-200 bg-white px-5 outline-none focus:border-black transition"
+
+placeholder="Search...">
+
+</div>
+
+<button class="mt-5 h-14 rounded-2xl bg-black text-white w-full font-semibold">
+
+Explore Properties
+
+</button>
+
+</div>
+
+</section>
+
+<section class="mt-8">
+
+<div class="px-6 flex items-center justify-between">
+
+<h2 class="font-extrabold text-xl">
+
+Categories
+
+</h2>
+
+<a class="text-sm font-semibold">
+
+View All
+
+</a>
+
+</div>
+
+<div class="flex gap-4 overflow-x-auto px-6 pt-5 pb-2">
+
+<button class="shrink-0 rounded-full bg-black text-white px-6 h-12 font-semibold">
+
+House
+
+</button>
+
+<button class="shrink-0 rounded-full bg-white px-6 h-12 card-shadow">
+
+Apartment
+
+</button>
+
+<button class="shrink-0 rounded-full bg-white px-6 h-12 card-shadow">
+
+Villa
+
+</button>
+
+<button class="shrink-0 rounded-full bg-white px-6 h-12 card-shadow">
+
+Office
+
+</button>
+
+<button class="shrink-0 rounded-full bg-white px-6 h-12 card-shadow">
+
+Land
+
+</button>
+
+</div>
+
+</section>
+
+<section class="mt-10 px-6">
+
+<div class="flex justify-between items-center">
+
+<h2 class="font-black text-2xl">
+
+Featured
+
+</h2>
+
+<a class="text-sm font-semibold">
+
+See All
+
+</a>
+
+</div>
+
+<div class="mt-6 bg-white rounded-[32px] overflow-hidden card-shadow">
+
+<div class="relative">
+
+<img
+
+src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c"
+
+class="w-full h-72 object-cover">
+
+<div class="absolute top-5 left-5">
+
+<span class="bg-white rounded-full px-4 h-10 inline-flex items-center text-sm font-bold">
+
+For Sale
+
+</span>
+
+</div>
+
+<div class="absolute top-5 right-5">
+
+<button class="w-12 h-12 rounded-full bg-white flex items-center justify-center">
+
+<svg width="20" height="20" fill="none" stroke="black" stroke-width="2" viewBox="0 0 24 24">
+
+<path d="M12 21s-7-4.4-7-10a4 4 0 017-2.6A4 4 0 0119 11c0 5.6-7 10-7 10z"/>
+
+</svg>
+
+</button>
+
+</div>
+
+</div>
+
+<div class="p-6">
+
+<div class="flex items-center justify-between">
+
+<h3 class="text-2xl font-black">
+
+Modern Villa
+
+</h3>
+
+<span class="font-black text-xl">
+
+$850K
+
+</span>
+
+</div>
+
+<p class="text-gray-500 mt-3 leading-7">
+
+California, United States
+
+</p>
+
+<div class="flex gap-5 mt-6 text-sm text-gray-600">
+
+<div>4 Beds</div>
+
+<div>3 Baths</div>
+
+<div>420m²</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
